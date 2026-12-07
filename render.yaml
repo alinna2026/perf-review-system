@@ -1,0 +1,14 @@
+# Render.com 免费部署配置（Blueprint）
+# 用法：把本文件夹推到 GitHub，然后在 Render 里 New → Blueprint，选这个仓库即可
+services:
+  - type: web
+    name: perf-app
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: TZ
+        value: Asia/Shanghai

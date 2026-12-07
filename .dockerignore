@@ -1,0 +1,8 @@
+.git
+.gitignore
+data
+*.zip
+*.log
+test.ps1
+test2.ps1
+启动系统.bat
